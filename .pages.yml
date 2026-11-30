@@ -1,5 +1,5 @@
 # Pages CMS configuration — https://pagescms.org/docs/
-#edit here if you want to make site changes that the other tabs doesn't allow you to.
+# edit here if you want to make site changes that the other tabs does not allow you to.
 
 media:
   - name: images
@@ -28,7 +28,7 @@ content:
     view:
       primary: title
       fields: [title, status, year]
-      sort: order
+      sort: [order]
     fields:
       - { name: title, label: Title, type: string, required: true }
       - name: status
