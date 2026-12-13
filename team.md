@@ -110,7 +110,7 @@ collaborators_heading: Collaborators
 collaborators_intro: We also regularly work with many other exciting creatives and artists.
 collaborators:
   - name: Eva Maria Küngas
-    role: Producer
+    role: Producer (Estonia)
   - name: Oscar Harding
     role: 3D Modelling and Animation
 layout: team
